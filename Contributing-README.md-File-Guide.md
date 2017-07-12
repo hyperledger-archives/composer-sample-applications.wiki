@@ -2,7 +2,7 @@ This is a guide to writing a `README.MD` for you Business Network.
 
 # Business Network Name
 
-> _Short introduction to the Business Network!
+> _Short introduction to the Business Network!_
 
 In the **Define** tab this in Business Network defines:
 
