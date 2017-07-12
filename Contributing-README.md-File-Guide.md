@@ -2,7 +2,7 @@ This is a guide to writing a `README.MD` for you Business Network.
 
 # Business Network Name
 
-> _Short introduction to the Business Network!_
+> Short introduction to the Business Network!
 
 In the **Define** tab this in Business Network defines:
 
@@ -18,7 +18,7 @@ In the **Define** tab this in Business Network defines:
 **Event(s)**
 `Event`
 
-_Summarise how the elements of the Business Network interact!_
+Summarise how the elements of the Business Network interact!
 
 To test this Business Network Definition in the **Test** tab:
 
@@ -46,6 +46,6 @@ Submit a `Transaction` transaction:
 }
 ```
 
-_Summarise the the result of the test tab!_
+Summarise the the result of the test tab!
 
 Congratulations!
