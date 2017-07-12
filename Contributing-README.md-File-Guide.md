@@ -1,4 +1,4 @@
-This is a guide to writing a `README.MD` for you Business Network. 
+This is a guide to writing a `README.MD` for your Business Network. 
 
 # Business Network Name
 
